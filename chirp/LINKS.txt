@@ -1,0 +1,14 @@
+CHIRP driver links
+==================
+
+ 12  credit / reverse engineering
+     https://github.com/sq5bpf/uvk5-reverse-engineering
+
+ 29  GNU GPL license
+     http://www.gnu.org/licenses/
+
+141  FIRMWARE_VERSION_UPDATE
+     https://github.com/x3n01d/X4N4X-firmware-V1/releases/
+
+143  CHIRP_DRIVER_VERSION_UPDATE
+     https://github.com/x3n01d/X4N4X-firmware-V1/releases/
